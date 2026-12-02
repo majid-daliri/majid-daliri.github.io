@@ -1,7 +1,17 @@
 {% assign author = site.author %}
-<img class="author__avatar" src="{{ author.avatar | prepend: '/images/' | relative_url }}" alt="{{ author.name | escape }}" width="160" height="176">
+<img class="author__avatar" src="{{ author.avatar | prepend: '/images/' | relative_url }}?v={{ site.time | date: '%s' }}"
+     alt="{{ author.name | escape }}" width="970" height="940">
 <div class="author__content">
-  <h2 class="author__name">{{ author.name }}</h2>
+  <h2 class="author__name">
+    {% if page.url == '/' %}
+      <picture>
+        <source media="(prefers-reduced-motion: no-preference)" srcset="{{ '/assets/majid-daliri-signature.svg' | relative_url }}">
+        <img class="author__signature" src="{{ '/assets/majid-daliri-signature-still.svg' | relative_url }}" alt="{{ author.name | escape }}" width="908" height="186">
+      </picture>
+    {% else %}
+      {{ author.name | escape }}
+    {% endif %}
+  </h2>
   <p class="author__bio">{{ author.bio }}</p>
   <ul class="author__urls">
     {% if author.location %}<li class="author__location">{{ author.location }}</li>{% endif %}

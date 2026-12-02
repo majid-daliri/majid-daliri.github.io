@@ -7,13 +7,14 @@ description: Site for Majid Daliri
 url: https://majid-daliri.github.io
 baseurl: ""
 repository: majid-daliri/majid-daliri.github.io
+umami_website_id: # Public website ID from the owner's Umami Cloud dashboard.
 og_image: profile.jpg
 twitter:
   username: daliri__majid
 
 author:
   name: Majid Daliri
-  avatar: profile.jpg
+  avatar: contact-portrait.webp
   bio: PhD student in Computer Science
   location: New York, NY
   googlescholar: https://scholar.google.com/citations?user=MatRqXUAAAAJ&hl=en

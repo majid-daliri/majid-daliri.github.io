@@ -31,7 +31,7 @@ bundle exec jekyll build --strict_front_matter
 - `_config.yml`: site identity, profile links, and build settings.
 - `_layouts/` and `_includes/`: the shared page templates.
 - `assets/css/main.css`: all template styling, including mobile and print layouts.
-- `cv.pdf`, `resources/`, and `images/profile.jpg`: the CV, presentation materials, and profile photo.
+- The homepage and contact card share `images/contact-portrait.webp`. The CV lives at `cv.pdf`, and presentation materials are in `resources/`.
 - `talk_map/`: the talk map; its location data lives in `talk_map/org-locations.js`.
 
 Build output and installed dependencies are ignored by Git.

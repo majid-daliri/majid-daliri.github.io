@@ -1,7 +1,7 @@
 <header class="masthead">
   <nav class="masthead__inner-wrap" aria-label="Main navigation">
     <a class="site-title" href="{{ '/' | relative_url }}"{% if page.url == '/' %} aria-current="page"{% endif %}>
-      <img class="site-logo" src="{{ '/assets/logo.svg' | relative_url }}" alt="" width="36" height="36">
+      <span class="site-logo"><img src="{{ '/assets/logo.svg' | relative_url }}?v={{ site.time | date: '%s' }}" alt="" width="36" height="36"></span>
       <span>{{ site.title }}</span>
     </a>
     <ul class="site-nav">

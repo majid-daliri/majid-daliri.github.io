@@ -27,6 +27,7 @@ bundle exec jekyll build --strict_front_matter
   The All and year buttons filter the page in place. A Preprints button appears when that group is present in the data. Without JavaScript, every publication remains visible.
 - `_data/coauthors.yml`: verified professional profile links, keyed by the exact author names in the publication data (without equal-contribution asterisks). Names without a verified profile remain plain text. Full author order and contribution markers are preserved.
 - `_talks/` and `_teaching/`: individual talks and courses.
+- `_data/poems.yml` holds the Persian poems in reading order. To add a poem, copy the existing entry, replace the two lines in each couplet, and edit or omit the signature. The page at `/poetry/` uses [IranNastaliq](https://github.com/farsi-fonts/fonts-irannastaliq), hosted in `assets/fonts/` with its [SIL Open Font License](assets/fonts/IranNastaliq-OFL.txt).
 - `_data/navigation.yml`: navigation links.
 - `_config.yml`: site identity, profile links, and build settings.
 - `_layouts/` and `_includes/`: the shared page templates.

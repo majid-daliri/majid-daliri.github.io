@@ -193,6 +193,42 @@ pre code { padding: 0; font-size: inherit; }
 .teaching-page .page__content { max-width: 760px; }
 .teaching-page .document-actions a { gap: 6px; }
 
+/* Persian poetry */
+@font-face {
+  font-family: IranNastaliq;
+  src: url("../fonts/IranNastaliq.woff2") format("woff2");
+  font-display: swap;
+}
+.poetry-title { text-align: center; font-size: clamp(2rem, 4vw, 2.5rem); margin-bottom: 0; }
+.poem {
+  max-width: 26em;
+  margin-inline: auto;
+  font: clamp(1.5rem, 3.5vw, 2rem)/2.7 IranNastaliq, "Noto Nastaliq Urdu", serif;
+  word-spacing: 0.065em;
+  text-align: center;
+}
+.poem::before {
+  content: "";
+  display: block;
+  height: 28px;
+  margin: 18px auto 24px;
+  background: url("../poetry-ornament.svg") no-repeat center / contain;
+}
+.poem p {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  column-gap: 2em;
+  margin: 0;
+  break-inside: avoid;
+}
+.poem footer { margin-top: 0.25em; padding-inline-end: 6%; text-align: end; color: var(--link); }
+.poem em { font-style: normal; font-size: 1.15em; }
+@media screen and (max-width: 700px) {
+  .poem { max-width: 13em; font-size: clamp(1.375rem, 7.25vw, 2rem); }
+  .poem p { grid-template-columns: minmax(0, 1fr); }
+  .poem p + p { margin-top: 1em; }
+}
+
 /* Display the CV directly, including in browsers without an embedded PDF viewer. */
 .page__header--document { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 20px; margin-bottom: 32px; padding-bottom: 24px; border-bottom: 1px solid var(--border); }
 .page__header--document .page__title { margin: 0; }
@@ -388,7 +424,7 @@ pre code { padding: 0; font-size: inherit; }
 
 @media (max-width: 400px) {
   .masthead__inner-wrap, .site-content { padding-inline: 16px; }
-  .site-nav { gap: 0.25em 1em; }
+  .site-nav { gap: 0.25em clamp(0.5em, 10vw - 24px, 1em); }
   .sidebar { gap: 16px; }
   .author__avatar { height: 80px; }
 }
@@ -408,6 +444,7 @@ pre code { padding: 0; font-size: inherit; }
   .talk-back, .material-actions, .slide-controls { display: none; }
   .publication-index { display: none; }
   .publication, .teaching-entry { break-inside: avoid; }
+  .poem { font-size: min(3.5vw, 18pt); }
   .teaching-back { display: none; }
   .slide-page[hidden] { display: block; }
   .slide-page { break-after: page; }

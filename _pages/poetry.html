@@ -1,0 +1,21 @@
+---
+title: "Persian Poetry"
+permalink: /poetry/
+author_profile: false
+show_page_header: false
+description: "Persian poetry by Majid Daliri."
+---
+
+<h1 class="poetry-title">{{ page.title }}</h1>
+{% for poem in site.data.poems %}
+  <article class="poem" lang="fa" dir="rtl">
+    {% for couplet in poem.couplets %}
+      <p>
+        {% for line in couplet %}
+          <span>{{ line | escape }}</span>
+        {% endfor %}
+      </p>
+    {% endfor %}
+    {% if poem.signature %}<footer><em>{{ poem.signature | escape }}</em></footer>{% endif %}
+  </article>
+{% endfor %}

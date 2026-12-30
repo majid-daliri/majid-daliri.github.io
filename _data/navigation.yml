@@ -9,6 +9,9 @@ main:
   - title: "Talks"
     url: /talks/
 
+  - title: "Poetry"
+    url: /poetry/
+
   # Temporarily disabled alongside the CV page and its files.
   # - title: "CV"
   #   url: /cv/
